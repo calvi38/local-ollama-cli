@@ -12,4 +12,4 @@ python -m pip install -r requirements.txt
 python cli.py
 ```
 
-The default endpoint is `http://localhost:11434/api/generate`. Change `MODEL_NAME` in `cli.py` to use another installed model. Enter `exit` or `quit` to close the session.
+The default endpoint is `http://localhost:11434/api/generate`. Use `python cli.py --model YOUR_MODEL` to select another installed model. Enter `exit` or `quit` to close the session.
